@@ -1,0 +1,48 @@
+.custom-theme{
+    background-color: rgb(50, 98, 121);
+    border-color: rgb(50, 98, 121);
+    color: white;
+}
+
+.btn.custom-them:hover{
+    background-color: rgb(37, 71, 87);
+    border-color: rgb(37, 71, 87);
+    color: white;
+}
+
+.custom-icon{
+    position: relative;
+    display: inline-block;
+    background-color: white;
+    color: rgb(50, 98, 121);
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    transition: transform 0.2s ease;
+}
+
+.custom-icon i{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 1.1rem;
+    line-height: 1;
+}
+
+.social-link:hover .custom-icon{
+    transform: scale(1.08);
+}
+
+.carousel-item img{
+    height: 500px;
+    object-fit: cover;
+}
+
+#touristAttractions .carousel-item img{
+    width: 100%;
+    height: auto;
+    max-height: 600px;
+    object-fit: contain;
+}
